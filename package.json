@@ -7,7 +7,7 @@
     "ruler:revert": "ruler revert"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "^1.0.0"
   },
   "peerDependencies": {
     "typescript": "^6"
